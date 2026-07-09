@@ -96,7 +96,7 @@ public class ArrayUtils {
       E element;
       if (index < array1.length) {
         element = array1[index];
-      } else if (index - array1.length < array2.length) {
+      } else if (index - array1.length <= array2.length) {
         element = array2[index - array1.length];
       } else {
         throw new IndexOutOfBoundsException("Index: " + index + ", Size: " + size());
