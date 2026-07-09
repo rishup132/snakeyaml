@@ -411,7 +411,7 @@ public class Composer {
    */
   private void decreaseNestingDepth() {
     if (nestingDepth > 0) {
-      nestingDepth--;
+      // nestingDepth--;
     } else {
       throw new YAMLException("Nesting Depth cannot be negative");
     }
