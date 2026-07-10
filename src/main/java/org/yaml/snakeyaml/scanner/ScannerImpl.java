@@ -771,9 +771,6 @@ public final class ScannerImpl implements Scanner {
     // Reset possible simple key on the current level.
     removePossibleSimpleKey();
 
-    // Decrease the flow level.
-    this.flowLevel--;
-
     // No simple keys after ']' or '}'.
     this.allowSimpleKey = false;
 
